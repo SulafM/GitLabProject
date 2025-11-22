@@ -1,0 +1,4 @@
+My career goals are:
+- Learn advanced Flutter development.
+- Build mobile applications that help the community.
+- Improve my programming skills in Dart and Swift
